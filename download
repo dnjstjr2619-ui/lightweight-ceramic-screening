@@ -1,0 +1,7 @@
+.env
+.env.*
+*.key
+__pycache__/
+.ipynb_checkpoints/
+ceramic_results/
+*.zip

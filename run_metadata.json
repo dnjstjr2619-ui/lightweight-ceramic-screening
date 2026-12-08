@@ -1,0 +1,68 @@
+{
+  "retrieved_utc": "2026-12-08T12:44:32.529414+00:00",
+  "database_version": "2026.09.28",
+  "mp_api_version": "0.47.2",
+  "query": {
+    "has_props": [
+      "elasticity"
+    ],
+    "num_elements": [
+      2,
+      3
+    ],
+    "fields": [
+      "material_id",
+      "formula_pretty",
+      "elements",
+      "energy_above_hull",
+      "density",
+      "bulk_modulus",
+      "theoretical",
+      "volume",
+      "nsites"
+    ],
+    "elasticity_fallback": "material_id batches for missing ceramic K"
+  },
+  "K_source_counts_ceramic": {
+    "summary": 577
+  },
+  "framework_elements": [
+    "Al",
+    "B",
+    "Ca",
+    "Cr",
+    "Hf",
+    "Mg",
+    "Mo",
+    "Nb",
+    "Sc",
+    "Si",
+    "Ta",
+    "Ti",
+    "V",
+    "W",
+    "Y",
+    "Zr"
+  ],
+  "criteria": {
+    "ehull_max": 0.05,
+    "density_max": 4.0,
+    "K_min": 150.0,
+    "K_valid_max_exclusive": 500
+  },
+  "density_check": {
+    "material_id": "mp-1238815",
+    "calculated_g_cm3": 2.541908946284065,
+    "MP_g_cm3": 2.541908948957029,
+    "relative_error_percent": 1.051557582072664e-07
+  },
+  "counts": {
+    "API": 10329,
+    "Ceramic scope": 577,
+    "Valid data": 577,
+    "Stable": 356,
+    "Lightweight": 144,
+    "High K": 64,
+    "Distinct formulas": 42
+  }
+}

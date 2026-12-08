@@ -1,0 +1,5 @@
+mp-api==0.47.2
+pandas
+numpy
+matplotlib
+pymatgen
